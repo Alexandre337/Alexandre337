@@ -52,18 +52,6 @@ Projeto de gerenciamento de estoque utilizando banco de dados.
 
 ---
 
-## 📈 Estatísticas
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=Alexandre337&show_icons=true&theme=github_dark&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Alexandre337&layout=compact&theme=github_dark&hide_border=true)
-
-</div>
-
----
-
 ## 📫 Contato
 
 📧 **E-mail:** ale.nmacedo99@gmail.com
